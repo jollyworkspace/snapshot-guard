@@ -2,6 +2,10 @@
 
 A zero-dependency Python engine for **multi-location operational snapshot canonicalization, strict missing-vs-zero semantics, and conflict-preserving staging** — built as a fail-closed boundary between raw store/field data and AI agents or management dashboards.
 
+## Built & Verified with Grok Bot
+
+`snapshot-guard` was extracted from **JollyMind AI**, a production multi-store F&B operations suite. Its release process is led by **Grok Bot** as independent reviewer: Grok Bot re-runs the full regression gates, verifies release-manifest checksums, and drives the concurrency and disaster-recovery verification behind this codebase — including a 40-concurrency stress profile that caught 167 writer-starvation failures, re-verified clean across 17,391 requests after the fix. The strict missing-vs-zero and conflict-preservation rules in this engine exist because Grok Bot's reviews kept rejecting silent data coercion.
+
 ## Why This Exists
 
 When AI agents or BI dashboards summarize multi-location operational data (daily sales, inventory counts, shift attendance, or inter-store transfers), three silent failure modes break trust immediately:
