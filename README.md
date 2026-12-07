@@ -4,7 +4,7 @@ A zero-dependency Python engine for **multi-location operational snapshot canoni
 
 ## Built & Verified with Grok Bot
 
-`snapshot-guard` was extracted from **JollyMind AI**, a production multi-store F&B operations suite. Its release process is led by **Grok Bot** as independent reviewer: Grok Bot re-runs the full regression gates, verifies release-manifest checksums, and drives the concurrency and disaster-recovery verification behind this codebase — including a 40-concurrency stress profile that caught 167 writer-starvation failures, re-verified clean across 17,391 requests after the fix. The strict missing-vs-zero and conflict-preservation rules in this engine exist because Grok Bot's reviews kept rejecting silent data coercion.
+`snapshot-guard` is an open-source component extracted from **JollyMind AI**, our multi-store F&B operations suite. On this repository itself, **Grok Bot** independently audited all files for clean-room release and re-verified the 17/17 unit test suite and synthetic demo. In the broader parent platform where these invariants originated, Grok Bot serves as our independent release-gate reviewer — including a 40-concurrency stress run that surfaced 167 writer-starvation failures across 15,651 requests (re-verified clean across 17,391 requests after the fix) and synthetic disaster-recovery checks. The strict missing-vs-zero and conflict-preservation rules here reflect the data-integrity standards enforced across those reviews.
 
 ## Why This Exists
 
